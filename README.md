@@ -18,6 +18,28 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Business Operations & Specialized Verticals by Business Sub-Category (12 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/business-operations/](https://lancasteragentic.github.io/business-operations/) and live at [https://universalmcp.app/category/other-b2b-software](https://universalmcp.app/category/other-b2b-software):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Agriculture, AgTech & Farm Management](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/agriculture-farm-management-mcp-servers.md)** | 191 | [Docs Page](https://lancasteragentic.github.io/business-operations/agriculture-farm-management/) |
+| **[Commercial Printing, Signage & Promo Shops](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/printing-signage-promo-mcp-servers.md)** | 619 | [Docs Page](https://lancasteragentic.github.io/business-operations/printing-signage-promo/) |
+| **[Media, Publishing, Podcasts & Newsrooms](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/media-broadcast-publishing-mcp-servers.md)** | 1,590 | [Docs Page](https://lancasteragentic.github.io/business-operations/media-broadcast-publishing/) |
+| **[Telecom, Fiber ISP & WISP Billing/Operations](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/telecom-isp-billing-mcp-servers.md)** | 154 | [Docs Page](https://lancasteragentic.github.io/business-operations/telecom-isp-billing/) |
+| **[Utilities, Energy, Oil & Gas and Water Ops](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/utilities-energy-grid-mcp-servers.md)** | 602 | [Docs Page](https://lancasteragentic.github.io/business-operations/utilities-energy-grid/) |
+| **[Government, Municipal & GovTech Operations](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/government-municipal-govtech-mcp-servers.md)** | 175 | [Docs Page](https://lancasteragentic.github.io/business-operations/government-municipal-govtech/) |
+| **[Aviation, FBO, Charter & Marine Operations](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/aviation-marine-operations-mcp-servers.md)** | 297 | [Docs Page](https://lancasteragentic.github.io/business-operations/aviation-marine-operations/) |
+| **[Self-Storage, Parking & Coworking Spaces](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/self-storage-parking-ops-mcp-servers.md)** | 302 | [Docs Page](https://lancasteragentic.github.io/business-operations/self-storage-parking-ops/) |
+| **[Franchises & Multi-Location Operations](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/franchises-multi-location-mcp-servers.md)** | 512 | [Docs Page](https://lancasteragentic.github.io/business-operations/franchises-multi-location/) |
+| **[Waste Management, Roll-Off Dumpsters & Recycling](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/environmental-waste-recycling-mcp-servers.md)** | 176 | [Docs Page](https://lancasteragentic.github.io/business-operations/environmental-waste-recycling/) |
+| **[Pet Boarding, Doggy Daycare & Grooming](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/pet-boarding-grooming-care-mcp-servers.md)** | 139 | [Docs Page](https://lancasteragentic.github.io/business-operations/pet-boarding-grooming-care/) |
+| **[Security Guard Patrol, Alarm & Access Control](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/industries/security-guard-patrol-ops-mcp-servers.md)** | 126 | [Docs Page](https://lancasteragentic.github.io/business-operations/security-guard-patrol-ops/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Business Operations & Specialized Verticals Software Integrations
 
 | Software | Category | Description | Connect |
