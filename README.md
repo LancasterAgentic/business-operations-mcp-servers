@@ -1,206 +1,136 @@
-# Free Business Operations & Vertical SaaS MCP Servers for ChatGPT, Claude & AI Agents
+# Business Operations & Specialized Verticals MCP Servers for ChatGPT, Claude & Gemini (21,675 Software Tools)
 
-[![UniversalMCP MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
+[![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free%20for%20Everyone-16a34a)](https://universalmcp.app)
+[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-**Free Business Operations & Vertical SaaS MCP Servers for ChatGPT, Claude & AI Agents: Connect 341 Business Operations & Vertical SaaS Apps via Model Context Protocol.**
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **21,675 specialized vertical SaaS, business operations, facilities, and enterprise software** over stateless remote Streamable HTTP MCP.
 
-Connect ChatGPT, Claude, Claude Code, Cursor, VS Code, Windsurf, and AI agents directly to **341 industry-specific vertical SaaS, B2B operations, print/sign, pet care, and specialized business platforms platforms** over stateless remote Streamable HTTP MCP. Powered by [UniversalMCP](https://universalmcp.app), every endpoint is **100% free for everyone** with view-only defaults, per-user/per-area permissions, and zero stored business records.
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Directory (16,893+ Apps):** [https://universalmcp.app](https://universalmcp.app)
-- **Flagship Multi-App Hub Endpoint:** `https://api.universalmcp.app/mcp`
-- **Dedicated Per-App Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Authentication:** OAuth 2.0 / 2.1 Dynamic Discovery (`/.well-known/oauth-protected-resource`) with bring-your-own credentials
-- **Pricing:** **100% free for everyone** (individuals and teams, unlimited apps, unlimited users, no credit card required)
+- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
+- **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
+- **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
-- **Operator:** **Lancaster Agentic LLC** (`ops@universalmcp.app`)
+- **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
 
-## Browse All 341 Business Operations & Vertical SaaS MCP Servers by Stack
+## Featured Business Operations & Specialized Verticals Software Integrations
 
-Every single business operations & vertical saas integration is organized into fast-loading Markdown tables inside [`stacks/`](./stacks/) so GitHub renders 100% of endpoints with zero truncation:
-
-| Micro-Category Stack | Apps | Top Recognizable Software | Endpoint Table |
-|---|---:|---|---|
-| **Specialized Vertical Services** | 18 | DaySmart Pet, Salonist, MoeGo, Function Point, Tukios | [specialized-vertical-services.md](./stacks/specialized-vertical-services.md) |
-| **B2B Business Operations Software (0-9-K, Part 1/2)** | 162 | Coursera, Huntress, Dreamhost, Buzzsprout, Getty Images | [b2b-business-operations-software-part-1.md](./stacks/b2b-business-operations-software-part-1.md) |
-| **B2B Business Operations Software (K-Z, Part 2/2)** | 161 | TinyURL, Namecheap, ProProfs Quiz Maker, SmugMug, Originality.ai | [b2b-business-operations-software-part-2.md](./stacks/b2b-business-operations-software-part-2.md) |
-
----
-
-## Featured Business Operations & Vertical SaaS MCP Servers (Quick Preview)
-
-| Software | Auth | Free MCP Endpoint | Official API Docs | Connect Free |
-|---|---|---|---|---|
-| **Coursera** | OAuth 2.0 | `https://api.universalmcp.app/mcp/coursera` | [Vendor Site](https://dev.coursera.com) | [Setup Guide](https://universalmcp.app/mcp/coursera) |
-| **TinyURL** | API Key | `https://api.universalmcp.app/mcp/tinyurl` | [Vendor Site](https://tinyurl.com) | [Setup Guide](https://universalmcp.app/mcp/tinyurl) |
-| **Namecheap** | API Key | `https://api.universalmcp.app/mcp/namecheap` | [Vendor Site](https://www.namecheap.com) | [Setup Guide](https://universalmcp.app/mcp/namecheap) |
-| **Huntress** | API Key | `https://api.universalmcp.app/mcp/huntress` | [Vendor Site](https://api.huntress.io/docs) | [Setup Guide](https://universalmcp.app/mcp/huntress) |
-| **Dreamhost** | API Key | `https://api.universalmcp.app/mcp/dreamhost` | [Vendor Site](https://www.dreamhost.com) | [Setup Guide](https://universalmcp.app/mcp/dreamhost) |
-| **Buzzsprout** | API Key | `https://api.universalmcp.app/mcp/buzzsprout` | [Vendor Site](https://www.buzzsprout.com) | [Setup Guide](https://universalmcp.app/mcp/buzzsprout) |
-| **Getty Images** | OAuth 2.0 | `https://api.universalmcp.app/mcp/getty-images` | [API Docs](https://api.apis.guru/v2/specs/gettyimages.com/3/openapi.json) | [Setup Guide](https://universalmcp.app/mcp/getty-images) |
-| **ProProfs Quiz Maker** | API Key | `https://api.universalmcp.app/mcp/proprofs-quiz-maker` | [Vendor Site](https://www.proprofs.com/quiz-school) | [Setup Guide](https://universalmcp.app/mcp/proprofs-quiz-maker) |
-| **Codeberg** | API Key | `https://api.universalmcp.app/mcp/codeberg` | [Vendor Site](https://codeberg.org) | [Setup Guide](https://universalmcp.app/mcp/codeberg) |
-| **SmugMug** | API Key | `https://api.universalmcp.app/mcp/smugmug` | [Vendor Site](https://smugmug.com) | [Setup Guide](https://universalmcp.app/mcp/smugmug) |
-| **easyDNS** | API Key | `https://api.universalmcp.app/mcp/easydns` | [Vendor Site](https://easydns.com) | [Setup Guide](https://universalmcp.app/mcp/easydns) |
-| **ipdata.co** | API Key | `https://api.universalmcp.app/mcp/ipdata-co` | [Vendor Site](https://ipdata.co) | [Setup Guide](https://universalmcp.app/mcp/ipdata-co) |
-| **Originality.ai** | API Key | `https://api.universalmcp.app/mcp/originality-ai` | [Vendor Site](https://originality.ai) | [Setup Guide](https://universalmcp.app/mcp/originality-ai) |
-| **IONOS Hosting Services** | API Key | `https://api.universalmcp.app/mcp/ionos-hosting-services` | [Vendor Site](https://www.ionos.com) | [Setup Guide](https://universalmcp.app/mcp/ionos-hosting-services) |
-| **Soax** | API Key | `https://api.universalmcp.app/mcp/soax` | [Vendor Site](https://soax.com) | [Setup Guide](https://universalmcp.app/mcp/soax) |
+| Software | Category | Description | Connect |
+|---|---|---|---|
+| [WordPress](https://universalmcp.app/mcp/wordpress) | Other B2B Software | Open source CMS for websites, blogs and apps; self-hosted with a developer portal. | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/wordpress) |
+| [Microsoft Excel](https://universalmcp.app/mcp/microsoft-excel) | Other B2B Software | Other B2B Software software (microsoft.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/microsoft-excel) |
+| [Brave](https://universalmcp.app/mcp/brave) | Other B2B Software | The Brave browser is a fast, private and secure web browser for PC, Mac and mobile. D... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/brave) |
+| [Braze](https://universalmcp.app/mcp/braze) | Other B2B Software | Other B2B Software software (braze.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/braze) |
+| [Mapbox](https://universalmcp.app/mcp/mapbox) | Other B2B Software | American geospatial technology company that produces tools for map designers and appl... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/mapbox) |
+| [Microsoft Dynamics NAV](https://universalmcp.app/mcp/microsoft-dynamics-nav) | Other B2B Software | Hosted on on-premises Microsoft SQL Server with published OData and SOAP web services... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/microsoft-dynamics-nav) |
+| [Microsoft Dynamics SL](https://universalmcp.app/mcp/microsoft-dynamics-sl) | Other B2B Software | Runs on on-premises Microsoft SQL Server with legacy Dynamics SL Web Services (SOAP)... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/microsoft-dynamics-sl) |
+| [Zscaler](https://universalmcp.app/mcp/zscaler) | Other B2B Software | Other B2B Software software (zscaler.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/zscaler) |
+| [Ghost](https://universalmcp.app/mcp/ghost) | Other B2B Software | Open-source publishing platform for websites, email newsletters and paid memberships... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/ghost) |
+| [Microsoft Dynamics 365 Community](https://universalmcp.app/mcp/microsoft-dynamics-365-community) | Other B2B Software | Other B2B Software software (microsoft.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/microsoft-dynamics-365-community) |
+| [Feedly](https://universalmcp.app/mcp/feedly) | Other B2B Software | The best way to follow your favorite blogs, news sites, YouTube shows, podcasts, tumb... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/feedly) |
+| [Adobe Workfront](https://universalmcp.app/mcp/adobe-workfront) | Other B2B Software | Other B2B Software software (adobe.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/adobe-workfront) |
+| [Flickr](https://universalmcp.app/mcp/flickr) | Other B2B Software | The nicest place on the internet is here for you: inspiration, community, creativity... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/flickr) |
+| [Hootsuite](https://universalmcp.app/mcp/hootsuite) | Other B2B Software | Other B2B Software software (hootsuite.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/hootsuite) |
+| [Dynatrace](https://universalmcp.app/mcp/dynatrace) | Other B2B Software | Other B2B Software software (dynatrace.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/dynatrace) |
 
 ---
 
-## Quickstart Setup by AI Client
+## Browse All 21,675 Business Operations & Specialized Verticals MCP Servers (84 Shards)
 
-Connect the flagship hub (`https://api.universalmcp.app/mcp`) to reach all of your linked business apps at once, or paste any dedicated endpoint from [`stacks/`](./stacks/) (for example, `https://api.universalmcp.app/mcp/coursera`).
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under [`stacks/`](./stacks/) so GitHub and search crawlers index 100% of endpoints without truncation:
 
-### ChatGPT
-
-1. Open **ChatGPT** and go to **Settings -> Apps & Connectors -> Create** (Developer Mode or Custom Connector).
-2. Enter `Coursera` (or `UniversalMCP`) as the name and paste `https://api.universalmcp.app/mcp/coursera`.
-3. Select **OAuth** authentication, click **Create**, sign in to your UniversalMCP account, and click **Allow**.
-
-### Claude (Web & Desktop)
-
-1. Open **Claude** (`claude.ai` or Claude Desktop) and go to **Settings -> Connectors -> Add custom connector**.
-2. Name it `Coursera` (or `UniversalMCP`) and paste `https://api.universalmcp.app/mcp/coursera`.
-3. Complete the OAuth 2.0 browser sign-in prompt to enable it across Claude web, desktop, and mobile.
-
-### Claude Code
-
-Run in your terminal (see [`examples/claude-code.sh`](./examples/claude-code.sh)):
-
-```bash
-claude mcp add --transport http coursera https://api.universalmcp.app/mcp/coursera
-```
-
-### Cursor
-
-Add to `~/.cursor/mcp.json` or `.cursor/mcp.json` (see [`examples/mcp.json`](./examples/mcp.json)):
-
-```json
-{
-  "mcpServers": {
-    "universalmcp": {
-      "url": "https://api.universalmcp.app/mcp"
-    },
-    "coursera": {
-      "url": "https://api.universalmcp.app/mcp/coursera"
-    },
-    "tinyurl": {
-      "url": "https://api.universalmcp.app/mcp/tinyurl"
-    },
-    "namecheap": {
-      "url": "https://api.universalmcp.app/mcp/namecheap"
-    }
-  }
-}
-```
-
-### VS Code (GitHub Copilot / MCP)
-
-Add to `.vscode/mcp.json` (see [`examples/vscode-mcp.json`](./examples/vscode-mcp.json)):
-
-```json
-{
-  "servers": {
-    "universalmcp": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp"
-    },
-    "coursera": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/coursera"
-    },
-    "tinyurl": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/tinyurl"
-    },
-    "namecheap": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/namecheap"
-    }
-  }
-}
-```
-
-### Windsurf
-
-Add to `~/.codeium/windsurf/mcp_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "universalmcp": {
-      "serverUrl": "https://api.universalmcp.app/mcp"
-    }
-  }
-}
-```
-
----
-
-## Example AI Prompts
-
-- "Pull active customer records and recent service orders across our operations platform."
-- "Summarize weekly throughput, open jobs, and pending renewals across all branch locations."
-- "Identify accounts with missing billing contacts or upcoming contract expirations."
-- "Generate a weekly executive brief from our core B2B operational tools."
+| Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
+|---|---:|---|---:|---|
+| **Part 001** | 263 | `/business` to `Acquity` | 59.9 KB | [Browse 263 Tools](./stacks/part-001.md) |
+| **Part 002** | 259 | `ACR SDK for Mobile Applications` to `Agonic Technologies` | 60.2 KB | [Browse 259 Tools](./stacks/part-002.md) |
+| **Part 003** | 263 | `Agorize` to `ALMA Intelligence` | 60.2 KB | [Browse 263 Tools](./stacks/part-003.md) |
+| **Part 004** | 259 | `Almanak` to `API Endpoints` | 60.2 KB | [Browse 259 Tools](./stacks/part-004.md) |
+| **Part 005** | 258 | `API Grátis` to `Armour365: AI-powered Voice Biometrics` | 60.1 KB | [Browse 258 Tools](./stacks/part-005.md) |
+| **Part 006** | 258 | `Arms Cyber` to `Audius` | 60.3 KB | [Browse 258 Tools](./stacks/part-006.md) |
+| **Part 007** | 259 | `Audjust` to `Badgr` | 60.2 KB | [Browse 259 Tools](./stacks/part-007.md) |
+| **Part 008** | 263 | `Bagdor` to `Billable Call` | 60.2 KB | [Browse 263 Tools](./stacks/part-008.md) |
+| **Part 009** | 265 | `Billetweb` to `Bolt CMS` | 60.1 KB | [Browse 265 Tools](./stacks/part-009.md) |
+| **Part 010** | 265 | `Bolt Intelligence` to `Bugcrowd` | 60.2 KB | [Browse 265 Tools](./stacks/part-010.md) |
+| **Part 011** | 260 | `Bugfeed` to `Canary Data` | 60.2 KB | [Browse 260 Tools](./stacks/part-011.md) |
+| **Part 012** | 263 | `Canary Speech Ambient` to `Certopus` | 60.2 KB | [Browse 263 Tools](./stacks/part-012.md) |
+| **Part 013** | 262 | `CertScan` to `Clarity Codes` | 60.1 KB | [Browse 262 Tools](./stacks/part-013.md) |
+| **Part 014** | 251 | `Clarity Design System` to `Cloudways` | 60.1 KB | [Browse 251 Tools](./stacks/part-014.md) |
+| **Part 015** | 257 | `Cloudwise Synthetic Monitoring` to `Companyweb Prospect` | 60.2 KB | [Browse 257 Tools](./stacks/part-015.md) |
+| **Part 016** | 255 | `Comparyn` to `CosmWasm` | 60.1 KB | [Browse 255 Tools](./stacks/part-016.md) |
+| **Part 017** | 261 | `CostCreep` to `Curebot` | 60.1 KB | [Browse 261 Tools](./stacks/part-017.md) |
+| **Part 018** | 264 | `CurerTech` to `DataScope` | 60.3 KB | [Browse 264 Tools](./stacks/part-018.md) |
+| **Part 019** | 259 | `DataScope Forms` to `devglow` | 60.0 KB | [Browse 259 Tools](./stacks/part-019.md) |
+| **Part 020** | 257 | `Deviare Talent Vortex in Copilot` to `Dockwa` | 60.1 KB | [Browse 257 Tools](./stacks/part-020.md) |
+| **Part 021** | 263 | `DocLamp: Content Readiness for Rovo & Confluence` to `Dynamic Reporting` | 60.2 KB | [Browse 263 Tools](./stacks/part-021.md) |
+| **Part 022** | 257 | `Dynamic Stone Tools` to `eKlevo` | 60.1 KB | [Browse 257 Tools](./stacks/part-022.md) |
+| **Part 023** | 262 | `eKosztorysowanie` to `Entity Signal` | 60.1 KB | [Browse 262 Tools](./stacks/part-023.md) |
+| **Part 024** | 257 | `EntityChain` to `Evomilk` | 60.1 KB | [Browse 257 Tools](./stacks/part-024.md) |
+| **Part 025** | 257 | `EvoPdf Next` to `FBTECHIA` | 60.1 KB | [Browse 257 Tools](./stacks/part-025.md) |
+| **Part 026** | 261 | `FC Labs` to `FiscalBusiness` | 60.1 KB | [Browse 261 Tools](./stacks/part-026.md) |
+| **Part 027** | 263 | `FiscalNote` to `forfit` | 60.2 KB | [Browse 263 Tools](./stacks/part-027.md) |
+| **Part 028** | 256 | `Forge` to `Funnelforms Legacy` | 60.1 KB | [Browse 256 Tools](./stacks/part-028.md) |
+| **Part 029** | 263 | `Funnelr` to `GForge` | 60.3 KB | [Browse 263 Tools](./stacks/part-029.md) |
+| **Part 030** | 258 | `GForge Next` to `Graph Research Labs` | 60.3 KB | [Browse 258 Tools](./stacks/part-030.md) |
+| **Part 031** | 259 | `GraphComment` to `Happy Dev` | 60.2 KB | [Browse 259 Tools](./stacks/part-031.md) |
+| **Part 032** | 263 | `Happy Meal Prep` to `HomelabOS` | 60.2 KB | [Browse 263 Tools](./stacks/part-032.md) |
+| **Part 033** | 263 | `HomeList` to `Iceshrimp.NET` | 60.1 KB | [Browse 263 Tools](./stacks/part-033.md) |
+| **Part 034** | 260 | `iChatbook` to `Influence4You` | 60.2 KB | [Browse 260 Tools](./stacks/part-034.md) |
+| **Part 035** | 253 | `Influitive` to `Internet Information Services` | 60.2 KB | [Browse 253 Tools](./stacks/part-035.md) |
+| **Part 036** | 263 | `Interscape` to `Jackrabbit Class` | 60.3 KB | [Browse 263 Tools](./stacks/part-036.md) |
+| **Part 037** | 265 | `Jackrabbit Dance` to `Kameleoon` | 60.1 KB | [Browse 265 Tools](./stacks/part-037.md) |
+| **Part 038** | 266 | `Kami` to `KnolCase` | 60.1 KB | [Browse 266 Tools](./stacks/part-038.md) |
+| **Part 039** | 260 | `Knots.io` to `LCSystem` | 60.1 KB | [Browse 260 Tools](./stacks/part-039.md) |
+| **Part 040** | 265 | `LDSOFT` to `Linformatica Co` | 60.3 KB | [Browse 265 Tools](./stacks/part-040.md) |
+| **Part 041** | 256 | `Lingofy` to `Loop` | 60.1 KB | [Browse 256 Tools](./stacks/part-041.md) |
+| **Part 042** | 263 | `Loop Billing` to `MailMunch` | 60.1 KB | [Browse 263 Tools](./stacks/part-042.md) |
+| **Part 043** | 256 | `MailNinja` to `MaxiPBX` | 60.1 KB | [Browse 256 Tools](./stacks/part-043.md) |
+| **Part 044** | 261 | `Maxit Desenvolvimento de Software e Aplicativos` to `MetriCal` | 60.3 KB | [Browse 261 Tools](./stacks/part-044.md) |
+| **Part 045** | 262 | `MetricProof` to `Modern Web` | 60.1 KB | [Browse 262 Tools](./stacks/part-045.md) |
+| **Part 046** | 264 | `Moderncampus` to `MVP One` | 60.2 KB | [Browse 264 Tools](./stacks/part-046.md) |
+| **Part 047** | 260 | `MW Software` to `NetBeez` | 60.2 KB | [Browse 260 Tools](./stacks/part-047.md) |
+| **Part 048** | 261 | `NETBITS` to `Nomic Foundation` | 60.2 KB | [Browse 261 Tools](./stacks/part-048.md) |
+| **Part 049** | 261 | `Nominatim` to `Oddmuse` | 60.1 KB | [Browse 261 Tools](./stacks/part-049.md) |
+| **Part 050** | 260 | `Odds API` to `Open Worship` | 60.2 KB | [Browse 260 Tools](./stacks/part-050.md) |
+| **Part 051** | 266 | `Open-Meteo Weather API` to `Orion West` | 60.1 KB | [Browse 266 Tools](./stacks/part-051.md) |
+| **Part 052** | 263 | `Orionx` to `Paradev (formerly Superset)` | 60.3 KB | [Browse 263 Tools](./stacks/part-052.md) |
+| **Part 053** | 261 | `Paradigm Software` to `Performance Data Loader` | 60.3 KB | [Browse 261 Tools](./stacks/part-053.md) |
+| **Part 054** | 259 | `Performio` to `Pixelcom` | 60.1 KB | [Browse 259 Tools](./stacks/part-054.md) |
+| **Part 055** | 261 | `Pixelfed` to `Portion.io` | 60.2 KB | [Browse 261 Tools](./stacks/part-055.md) |
+| **Part 056** | 255 | `Portnox Cloud` to `Productboard` | 60.2 KB | [Browse 255 Tools](./stacks/part-056.md) |
+| **Part 057** | 261 | `ProductBridge` to `Push To Display` | 60.2 KB | [Browse 261 Tools](./stacks/part-057.md) |
+| **Part 058** | 262 | `PushCallMe` to `QuizAPI` | 60.1 KB | [Browse 262 Tools](./stacks/part-058.md) |
+| **Part 059** | 261 | `Quizell` to `Record Guardian Technologies` | 60.3 KB | [Browse 261 Tools](./stacks/part-059.md) |
+| **Part 060** | 261 | `Recordist` to `Resolver (Kroll)` | 60.3 KB | [Browse 261 Tools](./stacks/part-060.md) |
+| **Part 061** | 259 | `Resonate - Flow Metrics & Cycle Time` to `Roam-bot` | 60.1 KB | [Browse 259 Tools](./stacks/part-061.md) |
+| **Part 062** | 262 | `ROAR` to `SalaryBox` | 60.1 KB | [Browse 262 Tools](./stacks/part-062.md) |
+| **Part 063** | 261 | `Salaí` to `screenshot.fyi` | 60.0 KB | [Browse 261 Tools](./stacks/part-063.md) |
+| **Part 064** | 257 | `Screenshotbase` to `ServerMaid` | 60.2 KB | [Browse 257 Tools](./stacks/part-064.md) |
+| **Part 065** | 261 | `ServerOS` to `SignPath` | 60.2 KB | [Browse 261 Tools](./stacks/part-065.md) |
+| **Part 066** | 260 | `Signs101` to `SlipBoss` | 60.1 KB | [Browse 260 Tools](./stacks/part-066.md) |
+| **Part 067** | 257 | `SlipKiln` to `Solinftec` | 60.1 KB | [Browse 257 Tools](./stacks/part-067.md) |
+| **Part 068** | 261 | `Solinov Tecnologia` to `SPRAYE` | 60.1 KB | [Browse 261 Tools](./stacks/part-068.md) |
+| **Part 069** | 259 | `Spreadsheet Checkup` to `STRATAFOLIO` | 60.3 KB | [Browse 259 Tools](./stacks/part-069.md) |
+| **Part 070** | 257 | `StrataPT` to `Swag Pro` | 60.1 KB | [Browse 257 Tools](./stacks/part-070.md) |
+| **Part 071** | 260 | `Swagger2OpenAPI Converter` to `TASKING` | 60.1 KB | [Browse 260 Tools](./stacks/part-071.md) |
+| **Part 072** | 262 | `TaskMuncher` to `Testworthy` | 60.3 KB | [Browse 262 Tools](./stacks/part-072.md) |
+| **Part 073** | 253 | `Tether Device Trust Platform` to `Timetjek` | 60.3 KB | [Browse 253 Tools](./stacks/part-073.md) |
+| **Part 074** | 268 | `timetonic` to `Trakroom` | 60.3 KB | [Browse 268 Tools](./stacks/part-074.md) |
+| **Part 075** | 261 | `Traleado` to `Turn Global` | 60.1 KB | [Browse 261 Tools](./stacks/part-075.md) |
+| **Part 076** | 262 | `Turnix TURN/STUN Service` to `UpdaterCloud` | 60.2 KB | [Browse 262 Tools](./stacks/part-076.md) |
+| **Part 077** | 258 | `Updatify` to `Vello` | 60.2 KB | [Browse 258 Tools](./stacks/part-077.md) |
+| **Part 078** | 263 | `Vellum & Loom Technical Drafting Workbench` to `Viralnoise` | 60.3 KB | [Browse 263 Tools](./stacks/part-078.md) |
+| **Part 079** | 261 | `ViralNote` to `W4` | 60.2 KB | [Browse 261 Tools](./stacks/part-079.md) |
+| **Part 080** | 258 | `w4oapps` to `weroute` | 60.3 KB | [Browse 258 Tools](./stacks/part-080.md) |
+| **Part 081** | 263 | `WeSendit` to `Workona` | 60.2 KB | [Browse 263 Tools](./stacks/part-081.md) |
+| **Part 082** | 260 | `Workout Time App` to `Yellowbox Locker Management Software` | 60.1 KB | [Browse 260 Tools](./stacks/part-082.md) |
+| **Part 083** | 265 | `YellowCloud` to `Zola` | 60.3 KB | [Browse 265 Tools](./stacks/part-083.md) |
+| **Part 084** | 58 | `ZOLL Data Systems` to `⏱️ Customer Portal SLAs` | 14.2 KB | [Browse 58 Tools](./stacks/part-084.md) |
 
 ---
 
-## Security, Permissions & Pricing
-
-- **Zero stored business records:** UniversalMCP operates as a stateless pass-through MCP connector. Your credentials never appear in AI chat threads, and business records are never stored at rest or used to train AI models.
-- **View-only defaults & 1-click disconnect:** New connections start in view-only mode with a timestamped activity timeline and instant 1-click disconnect.
-- **Per-user, per-area permissions:** Share company connections safely with teammates while controlling exactly which software areas each user can view or update.
-- **100% free for everyone:** Free for individuals and teams (`$0/month`), unlimited apps, unlimited users, and no credit card required.
-
----
-
-## Full UniversalMCP Vertical Repository Network (16,893 Free MCP Servers)
-
-- **[`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp)** - Flagship UniversalMCP Hub & A-Z Directory (16,893 Apps)
-- **[`LancasterAgentic/openapi-to-mcp`](https://github.com/LancasterAgentic/openapi-to-mcp)** - Convert Any OpenAPI, Swagger, or REST API to Remote MCP
-
-| Vertical Repository | Apps | Focus |
-|---|---:|---|
-| [`LancasterAgentic/accounting-erp-mcp-servers`](https://github.com/LancasterAgentic/accounting-erp-mcp-servers) | 905 | Accounting & ERP |
-| [`LancasterAgentic/ai-automation-mcp-servers`](https://github.com/LancasterAgentic/ai-automation-mcp-servers) | 1,841 | AI & Automation |
-| [`LancasterAgentic/business-operations-mcp-servers`](https://github.com/LancasterAgentic/business-operations-mcp-servers) *(this repo)* | 341 | Business Operations & Vertical SaaS |
-| [`LancasterAgentic/communications-productivity-mcp-servers`](https://github.com/LancasterAgentic/communications-productivity-mcp-servers) | 2,400 | Communications & Productivity |
-| [`LancasterAgentic/construction-real-estate-mcp-servers`](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers) | 186 | Construction & Real Estate |
-| [`LancasterAgentic/crm-sales-mcp-servers`](https://github.com/LancasterAgentic/crm-sales-mcp-servers) | 1,615 | CRM & Sales |
-| [`LancasterAgentic/customer-support-mcp-servers`](https://github.com/LancasterAgentic/customer-support-mcp-servers) | 333 | Customer Support & ITSM |
-| [`LancasterAgentic/data-analytics-bi-mcp-servers`](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers) | 963 | Data, Analytics & BI |
-| [`LancasterAgentic/devops-security-mcp-servers`](https://github.com/LancasterAgentic/devops-security-mcp-servers) | 1,943 | DevOps, Cloud & Security |
-| [`LancasterAgentic/ecommerce-mcp-servers`](https://github.com/LancasterAgentic/ecommerce-mcp-servers) | 626 | E-Commerce & Retail |
-| [`LancasterAgentic/education-lms-mcp-servers`](https://github.com/LancasterAgentic/education-lms-mcp-servers) | 266 | Education & LMS |
-| [`LancasterAgentic/field-service-mcp-servers`](https://github.com/LancasterAgentic/field-service-mcp-servers) | 395 | Field Service, Trades & Automotive |
-| [`LancasterAgentic/finance-fintech-mcp-servers`](https://github.com/LancasterAgentic/finance-fintech-mcp-servers) | 356 | Finance, FinTech & Insurance |
-| [`LancasterAgentic/healthcare-medical-mcp-servers`](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers) | 390 | Healthcare & Medical |
-| [`LancasterAgentic/hospitality-events-mcp-servers`](https://github.com/LancasterAgentic/hospitality-events-mcp-servers) | 405 | Hospitality, Events & Leisure |
-| [`LancasterAgentic/hr-payroll-mcp-servers`](https://github.com/LancasterAgentic/hr-payroll-mcp-servers) | 644 | HR, Payroll & Recruiting |
-| [`LancasterAgentic/legal-compliance-mcp-servers`](https://github.com/LancasterAgentic/legal-compliance-mcp-servers) | 281 | Legal & Compliance |
-| [`LancasterAgentic/logistics-supply-chain-mcp-servers`](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers) | 196 | Logistics, Freight & Fleet |
-| [`LancasterAgentic/manufacturing-inventory-mcp-servers`](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers) | 561 | Manufacturing, Inventory & Wholesale |
-| [`LancasterAgentic/marketing-analytics-mcp-servers`](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers) | 1,533 | Marketing & Growth |
-| [`LancasterAgentic/nonprofit-mcp-servers`](https://github.com/LancasterAgentic/nonprofit-mcp-servers) | 153 | Nonprofit, Fundraising & Civic |
-| [`LancasterAgentic/project-management-mcp-servers`](https://github.com/LancasterAgentic/project-management-mcp-servers) | 560 | Project Management & Workspaces |
-
----
-
-## Links & Legal
-
-- **Homepage:** [https://universalmcp.app](https://universalmcp.app)
-- **Full 16,893+ App Directory:** [https://universalmcp.app/directory/](https://universalmcp.app/directory/)
-- **Official MCP Registry:** [app.universalmcp/hub](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-- **Glama Connector Listing:** [glama.ai/mcp/connectors/app.universalmcp/hub](https://glama.ai/mcp/connectors/app.universalmcp/hub)
-- **Privacy Policy:** [https://universalmcp.app/privacy](https://universalmcp.app/privacy)
-- **Terms of Service:** [https://universalmcp.app/terms](https://universalmcp.app/terms)
-- **Contact:** `ops@universalmcp.app`
-
-Operated by **Lancaster Agentic LLC**. Licensed under the [MIT License](./LICENSE).
+*Operated by **Lancaster Agentic LLC**. Universal MCP is an independent platform and is not affiliated with third-party software vendors listed in this catalog.*
