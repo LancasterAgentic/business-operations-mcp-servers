@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "coursera": {
+      "url": "https://api.universalmcp.app/mcp/coursera"
+    },
+    "tinyurl": {
+      "url": "https://api.universalmcp.app/mcp/tinyurl"
+    },
+    "namecheap": {
+      "url": "https://api.universalmcp.app/mcp/namecheap"
+    }
+  }
+}
