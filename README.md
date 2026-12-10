@@ -5,6 +5,7 @@
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/LICENSE)
 
+> Universal MCP (by Lancaster Agentic LLC) connects business operations & specialized verticals software to ChatGPT, Claude, Gemini, and Copilot so teams can query operational records, automate data entry, monitor approvals, and generate live reports with per-user read-only defaults, optional writes, and zero stored business records.
 Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **19,850 specialized vertical SaaS, business operations, facilities, and enterprise software** over stateless remote Streamable HTTP MCP.
 
 Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
@@ -14,7 +15,7 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/catalog.json)
-- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@lancasteragentic.com`)
+- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@universalmcp.app`)
 
 ---
 
@@ -123,6 +124,15 @@ Every single software tool in this vertical is organized into fast-loading `40-8
 | **Part 075** | 257 | `Timelogger Plus` to `Master of Backups` | 60.7 KB | [Browse 257 Tools](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/stacks/part-075.md) |
 | **Part 076** | 239 | `Meeting Pilot` to `CRT Customer Login Portal` | 60.6 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/stacks/part-076.md) |
 | **Part 077** | 22 | `BuiltWith Technology Lookup` to `InflowPay` | 6.6 KB | [Browse 22 Tools](https://github.com/LancasterAgentic/business-operations-mcp-servers/blob/main/stacks/part-077.md) |
+
+## Security, Privacy & Governance
+
+- **Operator / Legal Entity:** Lancaster Agentic LLC (`support@universalmcp.app`)
+- **Security Architecture & Controls:** [https://universalmcp.app/security](https://universalmcp.app/security)
+- **Data Processing Addendum (DPA):** [https://universalmcp.app/dpa](https://universalmcp.app/dpa)
+- **Subprocessors List:** [https://universalmcp.app/subprocessors](https://universalmcp.app/subprocessors)
+- **Privacy Policy & Terms:** [Privacy](https://universalmcp.app/privacy) | [Terms](https://universalmcp.app/terms)
+- **Stateless Pass-Through:** Per-person, per-area Off / Read-Only / Read & Write permissions, envelope-encrypted OAuth/API credentials, zero stored business records, and zero AI model training.
 
 ---
 
